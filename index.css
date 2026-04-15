@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Buttons Layout */
+.choices {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Buttons Style */
+.choices button {
+    flex: 1;
+    margin: 10px;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* Different Colors */
+button:nth-child(1) {
+    background: #ff6b6b; /* Rock */
+}
+
+button:nth-child(2) {
+    background: #4ecdc4; /* Paper */
+}
+
+button:nth-child(3) {
+    background: #1a73e8; /* Scissors */
+}
+
+/* Hover Effects */
+.choices button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    opacity: 0.9;
+}
+
+/* Click Effect */
+.choices button:active {
+    transform: scale(0.95);
+}
+
+/* Result Section */
+.result {
+    margin-top: 20px;
+}
+
+.result p {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #444;
+}
+
+#winner {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #c33764;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .choices {
+        flex-direction: column;
+    }
+
+    .choices button {
+        width: 100%;
+        margin: 8px 0;
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
